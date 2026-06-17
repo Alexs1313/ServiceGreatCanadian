@@ -29,7 +29,7 @@ export const DINING_MENU: DiningMenuItem[] = [
     category: 'ASIAN CUISINE',
     price: 18,
     description:
-      'A warm noodle bowl with savoury broth, vegetables, herbs, and classic Asian-inspired flavours for a comforting casino resort meal.',
+      'A warm noodle bowl with savoury broth, vegetables, herbs, and classic Asian-inspired flavours for a comforting resort meal.',
     imageKey: 'guest_stay_menu_chopsticks_noodle_bowl',
   },
   {

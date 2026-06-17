@@ -1,6 +1,6 @@
 workflows:
   ios-workflow:
-    name: 'Service Great Canadian Casino'
+    name: 'Canadian Guest Service'
     max_build_duration: 120
     instance_type: mac_mini_m2
     integrations:

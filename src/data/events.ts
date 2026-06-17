@@ -204,7 +204,7 @@ const RESORT_EVENT_TEMPLATES: ResortEventTemplate[] = [
     guestInfo: 'Drop-in help',
     dressMood: 'Casual',
     description:
-      'A practical guest support session with tips for arrival, covered parking access, valet notes, direct casino entry, and smoother movement around the resort.',
+      'A practical guest support session with tips for arrival, covered parking access, valet notes, direct entry, and smoother movement around the resort.',
   },
   {
     id: 'lobster-legend-dinner',

@@ -9,7 +9,6 @@ import {
 } from 'react-native';
 
 import {icons} from '../data/assets';
-import {useAdaptive} from '../hooks/useAdaptive';
 import {colors} from '../constants/theme';
 import {fonts} from '../constants/theme';
 
@@ -20,7 +19,6 @@ type LoaderScreenProps = {
 };
 
 export function LoaderScreen({onComplete}: LoaderScreenProps) {
-  const adaptive = useAdaptive();
   const progress = useRef(new Animated.Value(0)).current;
 
   useEffect(() => {
@@ -60,17 +58,15 @@ export function LoaderScreen({onComplete}: LoaderScreenProps) {
             style={[
               styles.LoaderScreenLogoSigil,
               {
-                width: adaptive.loaderLogoSize,
-                height: adaptive.loaderLogoSize,
+                width: 220,
+                height: 220,
               },
             ]}
             resizeMode="contain"
           />
 
           <View style={styles.LoaderScreenBrandingFiligree}>
-            <Text style={styles.LoaderScreenTitleFiligree}>
-              Great Canadian Casino
-            </Text>
+            <Text style={styles.LoaderScreenTitleFiligree}>Canadian Guest</Text>
             <Text style={styles.LoaderScreenSubtitleFiligree}>Service</Text>
           </View>
 
@@ -105,6 +101,7 @@ const styles = StyleSheet.create({
   },
   LoaderScreenLogoSigil: {
     marginBottom: 48,
+    borderRadius: 50,
   },
   LoaderScreenBrandingFiligree: {
     alignItems: 'center',

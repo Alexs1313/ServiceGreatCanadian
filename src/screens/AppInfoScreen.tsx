@@ -24,13 +24,12 @@ export function AppInfoScreen() {
           },
         ]}
         showsVerticalScrollIndicator={false}>
-        <SubScreenHeader
-          title="App Info"
-          onBack={goBack}
-          inScroll
-        />
+        <SubScreenHeader title="App Info" onBack={goBack} inScroll />
         <View style={styles.AppInfoScreenBrandRow}>
-          <Image source={icons.logoSmall} style={styles.AppInfoScreenLogoSigil} />
+          <Image
+            source={icons.logoSmall}
+            style={styles.AppInfoScreenLogoSigil}
+          />
           <View>
             <Text style={styles.AppInfoScreenBrandFiligree}>
               {APP_DISPLAY_NAME}
@@ -69,6 +68,7 @@ const styles = StyleSheet.create({
   AppInfoScreenLogoSigil: {
     height: 48,
     width: 48,
+    borderRadius: 10,
   },
   AppInfoScreenBrandFiligree: {
     color: colors.cream,

@@ -1,5 +1,5 @@
 import React from 'react';
-import {StyleSheet, Text, View} from 'react-native';
+import {ScrollView, StyleSheet, Text, View} from 'react-native';
 import {useSafeAreaInsets} from 'react-native-safe-area-context';
 
 import {PrimaryButton} from '../components/buttons/PrimaryButton';
@@ -12,38 +12,42 @@ export function ServiceRequestSentScreen() {
   const insets = useSafeAreaInsets();
 
   return (
-    <View
-      style={[
-        styles.ServiceRequestSentScreenFacetChassis,
-        {paddingTop: insets.top + 40, paddingBottom: insets.bottom + 40},
-      ]}>
-      <View style={styles.ServiceRequestSentScreenIconEnclave}>
-        <Text style={styles.ServiceRequestSentScreenCheckSigil}>✓</Text>
-      </View>
+    <ScrollView
+      showsVerticalScrollIndicator={false}
+      contentContainerStyle={{flexGrow: 1}}>
+      <View
+        style={[
+          styles.ServiceRequestSentScreenFacetChassis,
+          {paddingTop: insets.top + 40, paddingBottom: insets.bottom + 40},
+        ]}>
+        <View style={styles.ServiceRequestSentScreenIconEnclave}>
+          <Text style={styles.ServiceRequestSentScreenCheckSigil}>✓</Text>
+        </View>
 
-      <View style={styles.ServiceRequestSentScreenTextEnclave}>
-        <Text style={styles.ServiceRequestSentScreenTitleFiligree}>
-          Service request sent
-        </Text>
-        <Text style={styles.ServiceRequestSentScreenDescription}>
-          Your request has been sent and is waiting for confirmation from the
-          resort team.
-        </Text>
-      </View>
+        <View style={styles.ServiceRequestSentScreenTextEnclave}>
+          <Text style={styles.ServiceRequestSentScreenTitleFiligree}>
+            Service request sent
+          </Text>
+          <Text style={styles.ServiceRequestSentScreenDescription}>
+            Your request has been sent and is waiting for confirmation from the
+            resort team.
+          </Text>
+        </View>
 
-      <View style={styles.ServiceRequestSentScreenStatusCard}>
-        <Text style={styles.ServiceRequestSentScreenStatusFiligree}>
-          ⏳ Waiting for confirmation
-        </Text>
-      </View>
+        <View style={styles.ServiceRequestSentScreenStatusCard}>
+          <Text style={styles.ServiceRequestSentScreenStatusFiligree}>
+            ⏳ Waiting for confirmation
+          </Text>
+        </View>
 
-      <PrimaryButton
-        label="Back to Services"
-        onPress={returnToServicesTab}
-        fullWidth
-        style={styles.ServiceRequestSentScreenAction}
-      />
-    </View>
+        <PrimaryButton
+          label="Back to Services"
+          onPress={returnToServicesTab}
+          fullWidth
+          style={styles.ServiceRequestSentScreenAction}
+        />
+      </View>
+    </ScrollView>
   );
 }
 

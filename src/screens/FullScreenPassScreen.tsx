@@ -15,7 +15,7 @@ export function FullScreenPassScreen() {
     <View style={styles.FullScreenPassScreenFacetChassis}>
       <Pressable
         onPress={goBack}
-        style={[styles.FullScreenPassScreenClosePortico, {top: 5}]}>
+        style={[styles.FullScreenPassScreenClosePortico, {top: 55}]}>
         <Text style={styles.FullScreenPassScreenCloseFiligree}>Close</Text>
       </Pressable>
 
@@ -86,6 +86,7 @@ const styles = StyleSheet.create({
     height: 132,
     opacity: 0.85,
     width: 129,
+    borderRadius: 30,
   },
   FullScreenPassScreenCodeEnclave: {
     alignItems: 'center',

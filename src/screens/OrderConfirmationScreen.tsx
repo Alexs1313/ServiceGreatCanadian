@@ -1,5 +1,5 @@
 import React from 'react';
-import {StyleSheet, Text, View} from 'react-native';
+import {ScrollView, StyleSheet, Text, View} from 'react-native';
 import {useSafeAreaInsets} from 'react-native-safe-area-context';
 
 import {PrimaryButton} from '../components/buttons/PrimaryButton';
@@ -18,40 +18,44 @@ export function OrderConfirmationScreen() {
   };
 
   return (
-    <View
-      style={[
-        styles.OrderConfirmationScreenFacetChassis,
-        {paddingTop: insets.top + 40, paddingBottom: insets.bottom + 40},
-      ]}>
-      <View style={styles.OrderConfirmationScreenIconEnclave}>
-        <Text style={styles.OrderConfirmationScreenCheckSigil}>✓</Text>
-      </View>
+    <ScrollView
+      showsVerticalScrollIndicator={false}
+      contentContainerStyle={{flexGrow: 1}}>
+      <View
+        style={[
+          styles.OrderConfirmationScreenFacetChassis,
+          {paddingTop: insets.top + 40, paddingBottom: insets.bottom + 50},
+        ]}>
+        <View style={styles.OrderConfirmationScreenIconEnclave}>
+          <Text style={styles.OrderConfirmationScreenCheckSigil}>✓</Text>
+        </View>
 
-      <View style={styles.OrderConfirmationScreenTextEnclave}>
-        <Text style={styles.OrderConfirmationScreenTitleFiligree}>
-          Dining order sent
-        </Text>
-        <Text style={styles.OrderConfirmationScreenDescription}>
-          Your dining request has been sent to the restaurant team.
-        </Text>
-      </View>
+        <View style={styles.OrderConfirmationScreenTextEnclave}>
+          <Text style={styles.OrderConfirmationScreenTitleFiligree}>
+            Dining order sent
+          </Text>
+          <Text style={styles.OrderConfirmationScreenDescription}>
+            Your dining request has been sent to the restaurant team.
+          </Text>
+        </View>
 
-      <View style={styles.OrderConfirmationScreenStatusCard}>
-        <Text style={styles.OrderConfirmationScreenStatusLabelFiligree}>
-          Status
-        </Text>
-        <Text style={styles.OrderConfirmationScreenStatusValueFiligree}>
-          Order Sent — Awaiting Preparation
-        </Text>
-      </View>
+        <View style={styles.OrderConfirmationScreenStatusCard}>
+          <Text style={styles.OrderConfirmationScreenStatusLabelFiligree}>
+            Status
+          </Text>
+          <Text style={styles.OrderConfirmationScreenStatusValueFiligree}>
+            Order Sent — Awaiting Preparation
+          </Text>
+        </View>
 
-      <PrimaryButton
-        label="Back to Menu"
-        onPress={handleBackToMenu}
-        fullWidth
-        style={styles.OrderConfirmationScreenAction}
-      />
-    </View>
+        <PrimaryButton
+          label="Back to Menu"
+          onPress={handleBackToMenu}
+          fullWidth
+          style={styles.OrderConfirmationScreenAction}
+        />
+      </View>
+    </ScrollView>
   );
 }
 

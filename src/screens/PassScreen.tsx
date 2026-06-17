@@ -26,7 +26,7 @@ export function PassScreen() {
         <View style={styles.PassScreenHeader}>
           <Text style={styles.PassScreenTitleFiligree}>Guest Pass</Text>
           <Text style={styles.PassScreenSubtitleFiligree}>
-            Your digital casino resort access pass for guest services and visit
+            Your digital resort access pass for guest services and visit
             support.
           </Text>
         </View>
