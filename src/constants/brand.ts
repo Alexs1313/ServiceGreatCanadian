@@ -1,1 +1,1 @@
-export const APP_DISPLAY_NAME = 'Canadian Guest Service';
+export const APP_DISPLAY_NAME = 'Guest Canadian Guide';

@@ -7,7 +7,7 @@ export const DESIGN_HEIGHT = 852;
 
 export const colors = {
   background: '#030807',
-  surface: '#070707',
+  surface: 'rgb(15, 15, 36)',
   surfaceDeep: '#07091e',
   card: '#161616',
   gold: '#d0a400',
@@ -23,7 +23,7 @@ export const colors = {
   black: '#000000',
   buttonText: '#07091e',
   progressTrack: '#524d49',
-  tabBar: '#0d0d0d',
+  tabBar: 'rgb(1, 1, 22)',
   skip: 'rgba(237, 228, 200, 0.6)',
   loaderOverlay: 'rgba(0, 0, 0, 0.5)',
 };

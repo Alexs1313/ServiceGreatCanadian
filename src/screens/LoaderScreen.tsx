@@ -66,8 +66,8 @@ export function LoaderScreen({onComplete}: LoaderScreenProps) {
           />
 
           <View style={styles.LoaderScreenBrandingFiligree}>
-            <Text style={styles.LoaderScreenTitleFiligree}>Canadian Guest</Text>
-            <Text style={styles.LoaderScreenSubtitleFiligree}>Service</Text>
+            <Text style={styles.LoaderScreenTitleFiligree}>Guest Canadian</Text>
+            <Text style={styles.LoaderScreenSubtitleFiligree}>Guide</Text>
           </View>
 
           <View style={styles.LoaderScreenProgressTrack}>

@@ -1,4 +1,4 @@
-package com.servicegreatcanadian
+package com.guest.canadian.guide
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

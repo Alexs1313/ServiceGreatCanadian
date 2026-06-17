@@ -1,4 +1,4 @@
-package com.servicegreatcanadian
+package com.guest.canadian.guide
 
 import android.app.Application
 import com.facebook.react.PackageList
